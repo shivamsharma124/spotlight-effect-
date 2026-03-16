@@ -1,0 +1,74 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+
+}
+:root{
+    --x:100px;
+    --y:200px;
+}
+
+#box
+{
+    top: 0;
+    left: 0;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    border: 2px solid white;
+    background: radial-gradient(200px at var(--x) var(--y),rgba(255, 255, 255, 0),black)
+}
+#outer
+{
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+#flash
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+  
+}
+#flash h1{
+    font-size: 45px;
+    color: blue;
+}
+#niche
+{
+    margin-top: 50px;
+    display: flex;
+   flex-direction: column;
+   gap :20px;
+}
+#niche>div>div{
+    height: 200px;
+    width: 350px;
+    border: 2px solid goldenrod;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    
+}
+#niche1,#niche2
+{
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    
+    
+}
+h3{
+    font-size: 50px;
+    align-self: center;
+}
+h5{
+    font-size: 30px;
+}
